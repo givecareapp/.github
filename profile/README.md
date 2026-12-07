@@ -41,16 +41,16 @@ The production GiveCare app is separate. These repos are the open evaluation, me
 
 ## Canonical public surfaces
 
-- **Product:** [givecareapp.com](https://givecareapp.com)
-- **Caregiver score:** [score.givecareapp.com](https://score.givecareapp.com)
-- **Benefits database:** [benefits.givecareapp.com](https://benefits.givecareapp.com)
-- **Care Policy Radar:** [givecareapp.com/policy](https://givecareapp.com/policy)
+- **Products:** [givecareapp.com](https://givecareapp.com)
+- **Open standard and research:** [givecarelabs.com](https://givecarelabs.com)
+- **Caregiver assessment:** [givecareapp.com/assessment](https://givecareapp.com/assessment)
+- **Benefits database:** [wiki.givecareapp.com/benefits](https://wiki.givecareapp.com/benefits/)
+- **Care Policy Radar:** [policy.givecareapp.com](https://policy.givecareapp.com)
 - **Care economy editorial:** [pulse.givecareapp.com](https://pulse.givecareapp.com)
 - **Caregiver knowledge base:** [wiki.givecareapp.com](https://wiki.givecareapp.com)
 - **InvisibleBench:** [bench.givecareapp.com](https://bench.givecareapp.com)
 - **GC-SDOH-30:** [givecareapp.com/sdoh](https://givecareapp.com/sdoh)
-- **Partner story:** [story.givecareapp.com](https://story.givecareapp.com)
-- **Labs network:** [givecareapp.com/labs](https://givecareapp.com/labs)
+- **Briefings:** [givecarelabs.com/briefings](https://givecarelabs.com/briefings)
 
 Use these canonical domains when citing GiveCare public work. The GitHub organization hosts the open-source benchmark, evaluation dataset, and toolkit; product support, benefits discovery, and public research surfaces live on the domains above.
 
